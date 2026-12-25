@@ -111,6 +111,6 @@ line and what other people in radio range can see.
 
 ## License
 
-Copyright (C) 2026 ASHCO. GNU Affero General Public License v3.0 (`LICENSE`; notice and pending
-additional terms in `NOTICE`). Security issues: please write to
+Copyright (C) 2026 ASHCO. GNU Affero General Public License v3.0 (`LICENSE`; notice in
+`NOTICE`). Security issues: please write to
 security@raven-messager.com (`SECURITY.md`), not a public issue.
